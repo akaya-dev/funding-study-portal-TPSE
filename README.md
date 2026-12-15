@@ -1,3 +1,7 @@
+[![CI](https://github.com/akaya-dev/funding-study-portal-TPSE/actions/workflows/ci.yml/badge.svg)](https://github.com/akaya-dev/funding-study-portal-TPSE/actions/workflows/ci.yml)
+
+Testing: see [TESTING.md](TESTING.md). Run all tests with `./gradlew build`.
+
 To run the code:
 
 1. Install JDK 25

@@ -37,8 +37,8 @@
 
 ## Testing
 - [ ] New backend logic is covered by JUnit tests.
-- [ ] All existing tests pass.
-- [ ] Frontend changes were tested manually in the browser.
+- [ ] All existing tests pass and the CI check is green.
+- [ ] Frontend changes were tested manually by another team member using `docs/testing/manual-test-checklist.md` and a protocol was added to `docs/testing/test-protocols/`.
 
 ## Frontend
 - [ ] Texts and labels are correct for our project (no leftover placeholder text).
